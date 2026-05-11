@@ -1,0 +1,25 @@
+# ── Entornos virtuales ────────────────────────────────────────────────────────
+venv_tf/
+.venv/
+env/
+venv/
+*.egg-info/
+
+# ── Dataset descargado (se regenera automáticamente con load_data()) ──────────
+*.npz
+
+# ── Temario (material de clase, no es parte de la entrega) ───────────────────
+temario/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
