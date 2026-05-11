@@ -1,0 +1,1 @@
+# Actividad-1.-Laboratorio-Clasificaci-n-de-d-gitos-utilizando-perceptrones-multicapa
